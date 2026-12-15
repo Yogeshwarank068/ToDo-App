@@ -9,7 +9,7 @@ const PORT = process.env.PORT || 5000;
 const app = express();
 
 app.use(cors({
-  origin: "https://frontend-6j0r.onrender.com"
+  origin: process.env.CORS_ORIGIN || "https://frontend-6j0r.onrender.com"
 }));
 app.use(express.json());
 
